@@ -91,7 +91,7 @@ export function About() {
               className="about-text text-white"
               variants={textVariant}
             >
-              Welcome to my portfolio! I'm Abhishek Kumar, a passionate Android Developer currently pursuing MCA from MMDU Mullana Haryana. I have strong Android development skills and enjoy building scalable and real-time applications. Skilled in Java, MySQL, API development, React JS, and Firebase. I am a motivated fresher eager to apply my development skills in a professional environment.
+              Welcome to my portfolio! I'm Abhishek Kumar, a passionate Android App Developer currently pursuing MCA from MMDU Mullana Haryana. I have strong Android development skills and enjoy building scalable and real-time applications. Skilled in Java, MySQL, API development, React JS, and Firebase. I am a motivated fresher eager to apply my development skills in a professional environment.
             </motion.p>
 
           </Col>

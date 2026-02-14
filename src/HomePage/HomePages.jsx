@@ -12,7 +12,7 @@ export function HomePages() {
     let i = 0;
     const typingInterval = setInterval(() => {
       if (i < fullText.length) {
-        setTypedText(prevText => prevText + fullText.charAt(i));
+        setTypedText(fullText.substring(0, i + 1));
         i++;
       } else {
         clearInterval(typingInterval);
@@ -129,7 +129,7 @@ export function HomePages() {
 
               {/* Left-to-Right Moving Text */}
               <p className="lead fs-2 fw-semibold text-warning moving-text">
-                A Passionate Android Developer
+                A Passionate Android App Developer
               </p>
 
               <p style={{ fontSize: "18px", lineHeight: "1.6" }}>
@@ -137,7 +137,7 @@ export function HomePages() {
                 A curious brain who love to explore new technology.
               </p>
               <motion.a
-                href="/docs/AbhishekNewResume1.pdf"
+                href="/docs/Resume22.pdf"
                 download
                 className="download-btn"
 

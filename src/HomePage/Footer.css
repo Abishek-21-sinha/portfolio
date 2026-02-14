@@ -3,3 +3,23 @@
   border-radius: 10px; /* rounded corners */
   /* box-shadow: 0px 0px 15px 5px rgba(255, 0, 255, 0.6); pinkish shadow jaisa education me */
 }
+.email-link {
+
+  color: #ffffff !important;   /* white color */
+
+  text-decoration: none;
+
+  font-weight: 500;
+
+  transition: all 0.3s ease;
+
+}
+
+/* hover effect */
+.email-link:hover {
+
+  color: #00ffff !important;
+
+  text-shadow: 0 0 10px #00ffff;
+
+}

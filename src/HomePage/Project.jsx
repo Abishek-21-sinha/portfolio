@@ -206,7 +206,7 @@ export function Project() {
                   <Button
                     variant="dark"
                     size="sm"
-                    href="#"
+                    href="https://github.com/Abishek-21-sinha/portfolio"
                   >
                     View Code
                   </Button>

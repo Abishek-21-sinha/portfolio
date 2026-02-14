@@ -1,5 +1,5 @@
 import React from "react";
-import { FaInstagram, FaLinkedin, FaGithub, FaFacebook } from "react-icons/fa";
+import { FaInstagram, FaLinkedin, FaGithub, FaFacebook, FaWhatsapp } from "react-icons/fa";
 import { motion } from "framer-motion";
 import "./Footer.css";
 
@@ -44,23 +44,34 @@ export default function Footer() {
   };
 
   const socials = [
+
     {
       icon: <FaInstagram />,
       link: "https://www.instagram.com/abhishek_sinha.21"
     },
+
     {
       icon: <FaLinkedin />,
       link: "https://www.linkedin.com/in/abhishek-kumar-375421288/"
     },
+
     {
       icon: <FaGithub />,
       link: "https://github.com/Abhishek-21-sinha"
     },
+
     {
       icon: <FaFacebook />,
       link: "https://facebook.com"
+    },
+
+    {
+      icon: <FaWhatsapp />,
+      link: "https://wa.me/9113194818?text=Hello%20Abhishek,%20I%20saw%20your%20portfolio"
     }
+
   ];
+
 
   return (
 
@@ -130,8 +141,18 @@ export default function Footer() {
           whileInView={{ opacity: 1 }}
           transition={{ delay: 0.5 }}
         >
-          Email: abhisheksinhabgs471@gmail.com
+
+          Email:{" "}
+
+          <a
+            href="mailto:abhisheksinhabgs471@gmail.com"
+            className="email-link"
+          >
+            abhisheksinhabgs471@gmail.com
+          </a>
+
         </motion.p>
+
 
 
         {/* Copyright */}

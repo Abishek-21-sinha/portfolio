@@ -126,29 +126,65 @@
 }
 
 /* Specific shadows for .edu-card */
-.edu-card {
-    box-shadow: 15px 5px 15px rgba(255, 0, 255, 0.3); /* Initial pink shadow */
-    margin-left: 0;
+.edu-card,
+.edu-card2 {
+
+    background: rgba(255,255,255,0.06);
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    display: inline-block;
+
+    width: 100%;
+
+    transition: all 0.4s ease;
+
+    transform-style: preserve-3d;
+
+    /* SAME animation as Skills */
+    animation: strongFloat 5s ease-in-out infinite;
+
 }
 
-/* Specific shadows for .edu-card2 */
-.edu-card2 {
-    box-shadow: -15px 5px 15px rgba(255, 0, 255, 0.3); /* Initial pink shadow on left */
-    margin-right: 0;
-}
 
 .edu-card:hover {
-    /* Lift up, slight 3D rotation, and scale */
-    transform: translateY(-8px) scale(1.01) rotateX(1deg) rotateY(-1deg);
-    /* Vibrant Shadow Change (Pink to Cyan Glow) */
-    box-shadow: 0 10px 30px rgba(0, 255, 255, 0.6), 0 0 15px rgba(255, 0, 255, 0.8);
+
+    transform:
+        translateY(-25px)
+        scale(1.08)
+        rotateX(6deg)
+        rotateY(-6deg);
+
+    box-shadow:
+        0 25px 60px rgba(0,255,255,0.9),
+        0 0 40px rgba(255,0,255,0.8),
+        0 0 80px rgba(0,255,255,0.5);
+
 }
 
+
 .edu-card2:hover {
-    /* Lift up, slight 3D rotation, and scale (mirrored for the second card) */
-    transform: translateY(-8px) scale(1.01) rotateX(1deg) rotateY(1deg);
-    /* Vibrant Shadow Change (Pink to Cyan Glow) */
-    box-shadow: 0 10px 30px rgba(0, 255, 255, 0.6), 0 0 15px rgba(255, 0, 255, 0.8);
+
+    transform:
+        translateY(-25px)
+        scale(1.08)
+        rotateX(6deg)
+        rotateY(6deg);
+
+    box-shadow:
+        0 25px 60px rgba(0,255,255,0.9),
+        0 0 40px rgba(255,0,255,0.8),
+        0 0 80px rgba(0,255,255,0.5);
+
+}
+
+.edu-card:hover,
+.edu-card2:hover {
+
+    animation-play-state: paused;
+
 }
 
 
