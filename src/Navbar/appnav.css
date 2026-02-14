@@ -1,0 +1,29 @@
+.cust_tum {
+  /* background-color: #007b5e; */
+  background: linear-gradient(135deg, #eaf4f6);;
+  padding: 0px 0;
+}
+
+.custom-container {
+  max-width: 1140px;
+  border: 2px solid #dee2e6;
+}
+
+.custom-nav-link {
+  background-color: #29313d;
+  color: white !important;
+  padding: 8px 16px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: 0.3s ease-in-out;
+  font-weight: 500;
+}
+
+.custom-nav-link:hover {
+  background-color: #569ebf;
+  color: white !important;
+  transform: scale(1.05);
+}
+.custom-nav-link {
+  cursor: pointer;   /* ✅ Hand pointer show hoga */
+}

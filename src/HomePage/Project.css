@@ -1,0 +1,230 @@
+/* Keyframes for a subtle floating effect (CONSTANTLY active) */
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* Keyframes for the pulsing border glow on hover */
+@keyframes pulse-glow {
+    0% {
+        /* Base glow (blue/cyan for a tech look) */
+        box-shadow: 0 0 10px rgba(0, 192, 255, 0.4), 0 0 0 rgba(0, 192, 255, 0);
+    }
+    100% {
+        /* Brighter glow */
+        box-shadow: 0 0 20px rgba(0, 192, 255, 0.8), 0 0 30px rgba(0, 192, 255, 0.6);
+    }
+}
+
+/* --- NEW Keyframes for Education Section --- */
+
+/* Timeline Dot Pulsing Glow */
+@keyframes dot-pulse {
+    0% {
+        box-shadow: 0 0 5px rgba(255, 0, 255, 0.5), 0 0 0 rgba(255, 255, 255, 0);
+    }
+    50% {
+        box-shadow: 0 0 15px rgba(255, 0, 255, 1), 0 0 8px rgba(255, 255, 255, 0.8);
+    }
+    100% {
+        box-shadow: 0 0 5px rgba(255, 0, 255, 0.5), 0 0 0 rgba(255, 255, 255, 0);
+    }
+}
+
+/* Timeline Line Gradient Flow */
+@keyframes line-flow {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 100% 50%;
+    }
+}
+
+/* --- Skill Icon Styles (Existing) --- */
+
+.skill-icon {
+    /* Existing Styles */
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.05); /* halka sa background */
+    border-radius: 12px;
+    padding: 10px;
+    
+    /* --- Animation and Interactivity Start --- */
+    
+    /* Smooth transition for all animated properties */
+    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.4s ease-in-out;
+    
+    /* Apply a slow, constant floating animation */
+    animation: float 6s ease-in-out infinite; /* Now active */
+
+    /* Enable 3D perspective and set viewpoint for the tilt effect */
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    
+    /* Add a clean, deep shadow when not hovered for better depth */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.skill-icon:hover {
+    /* 3D Tilt Effect: Rotates slightly on X and Y axis, and scales up more */
+    transform: perspective(1000px) scale(1.1) rotateX(3deg) rotateY(3deg); 
+    
+    /* Apply the pulsing glow animation instead of a static shadow */
+    animation: pulse-glow 1.5s infinite alternate; 
+    
+    /* Ensure the scale and tilt transition smoothly */
+    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.skill-icon img {
+    /* Existing Styles */
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+
+    /* Ensure the image scales smoothly with the container */
+    transition: transform 0.4s ease-in-out;
+}
+
+.skill-icon:hover img {
+    /* Make the image itself slightly rotate for extra pop */
+    transform: scale(0.95) rotate(3deg);
+}
+
+/* --- Education Section Styles (UPDATED) --- */
+
+.education-section {
+    position: relative;
+    /* Enable 3D perspective for child cards */
+    perspective: 1500px; 
+}
+
+.edu-card, .edu-card2 {
+    /* Base styles are shared */
+    background: rgba(255, 255, 255, 0.06); /* halka transparent background */
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    width: 100%;
+    
+    /* Professional Transition and 3D Setup */
+    transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.5s ease;
+    transform-style: preserve-3d;
+}
+
+/* Specific shadows for .edu-card */
+.edu-card {
+    box-shadow: 15px 5px 15px rgba(255, 0, 255, 0.3); /* Initial pink shadow */
+    margin-left: 0;
+}
+
+/* Specific shadows for .edu-card2 */
+.edu-card2 {
+    box-shadow: -15px 5px 15px rgba(255, 0, 255, 0.3); /* Initial pink shadow on left */
+    margin-right: 0;
+}
+
+.edu-card:hover {
+    /* Lift up, slight 3D rotation, and scale */
+    transform: translateY(-8px) scale(1.01) rotateX(1deg) rotateY(-1deg);
+    /* Vibrant Shadow Change (Pink to Cyan Glow) */
+    box-shadow: 0 10px 30px rgba(0, 255, 255, 0.6), 0 0 15px rgba(255, 0, 255, 0.8);
+}
+
+.edu-card2:hover {
+    /* Lift up, slight 3D rotation, and scale (mirrored for the second card) */
+    transform: translateY(-8px) scale(1.01) rotateX(1deg) rotateY(1deg);
+    /* Vibrant Shadow Change (Pink to Cyan Glow) */
+    box-shadow: 0 10px 30px rgba(0, 255, 255, 0.6), 0 0 15px rgba(255, 0, 255, 0.8);
+}
+
+
+.timeline-dot {
+    width: 18px;
+    height: 18px;
+    background: #ff00ff;
+    border-radius: 50%;
+    border: 3px solid white;
+    z-index: 2;
+    margin-right: 0;
+    
+    /* Continuous Pulse Animation */
+    animation: dot-pulse 2s infinite ease-in-out alternate;
+}
+
+.timeline-line {
+    flex-grow: 1; 
+    height: 4px;
+    z-index: 1;
+    margin-left: -2px; 
+    
+    /* Gradient Flow Setup */
+    background: linear-gradient(to right, #ff00ff, #ff4d4d, #ff00ff);
+    background-size: 200% 100%; /* Make the gradient wider than the line */
+    
+    /* Continuous Flow Animation */
+    animation: line-flow 10s linear infinite;
+
+    /* Shadow remains (Optional: you can also remove this and rely on background glow) */
+    box-shadow: 0px 0px 12px rgba(255, 0, 255, 0.7); 
+}
+
+/* --- Project Card Styles (UPDATED) --- */
+
+.project-card {
+    background: rgba(255, 255, 255, 0.06);
+    padding: 20px;
+    border-radius: 10px;
+    height: 100%;
+    text-align: center;
+    
+    /* Enhanced Professional Look: Smoother transition, 3D readiness */
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.4s ease-in-out;
+    transform-style: preserve-3d;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Subtle initial shadow for depth */
+}
+
+.project-card:hover {
+    /* More pronounced lift, tilt, and slight scale */
+    transform: translateY(-10px) scale(1.02) rotateX(1deg) rotateY(-2deg);
+    /* Cyan and Pink vibrant shadow mix, making it pop off the screen */
+    box-shadow: 0 15px 40px rgba(0, 255, 255, 0.5), 0 0 20px rgba(255, 0, 255, 0.5);
+}
+
+.project-media {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    object-fit: cover;
+    /* Transition for the media zoom inside the card */
+    transition: transform 0.4s ease-in-out; 
+}
+
+/* New: Zoom the media when the card is hovered */
+.project-card:hover .project-media {
+    transform: scale(1.05); /* Image/media slightly zooms in */
+}
+
+.project-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+.project-card p,
+.project-card h3 {
+    color: white;
+}

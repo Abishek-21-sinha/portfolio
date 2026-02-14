@@ -1,0 +1,5 @@
+.contact-card {
+  background: rgba(255, 255, 255, 0.06); /* same as edu-card */
+  border-radius: 10px;
+  /* box-shadow: -8px 0px 20px rgba(255, 0, 255, 0.6); pink-magenta shadow */
+}
